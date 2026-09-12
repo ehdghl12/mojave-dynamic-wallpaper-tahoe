@@ -1,5 +1,9 @@
 # Mojave Dynamic Desktop for macOS Tahoe
 
+<p align="center">
+  <img src="ss.gif" width="800">
+</p>
+
 이 프로젝트는 macOS Mojave(모하비)에서 처음 선보였던 **Dynamic Wallpaper**를 최신 macOS 환경에서 다시 사용할 수 있도록 재구현한 프로젝트입니다.
 
 과거 버전의 macOS에서는 원본 `Mojave.heic` 파일을 별도의 작업 없이 바로 Dynamic Wallpaper로 사용할 수 있었지만, 최신 macOS에서는 같은 파일이 일반 정적 배경화면으로 인식되는 경우가 있습니다.
@@ -19,42 +23,22 @@
 아래 적용 방법을 따라 진행하세요.
 
 
-
-1.` Mojave.heic`를 준비하세요. </br>
-2. `Mojave.heic`를 다음 위치에 복사합니다.
-
+1.`Mojave.heic`를 준비하세요.
+ </br>2. `Mojave.heic`를 다음 위치에 복사합니다.
 ```text
 ~/Library/Application Support/com.apple.mobileAssetDesktop/
 ```
-</br>
-3. 최신 버전의 macOS에서 정상적으로 작동되려면 터미널에서 아래 명령을 통해 변환되어야 합니다.
-
-
-</br>
+3.`Mojave-Tahoe-Dynamic.command`를 실행하세요</br>
 4. 새로 변환된 Mojave-Tahoe-Dynamic.heic를 적용하세요
-
 ```bash
 osascript -e 'tell application "System Events" to tell every desktop to set picture to "'"$HOME/Pictures/Mojave-Tahoe-Dynamic.heic"'"'
 ```
-
-</br>
-5. 시스템 재부팅 혹은 아래 명령을 실행하세요
-
+</br>5. 시스템 재부팅 혹은 아래 명령을 실행하세요
 ```bash
 killall WallpaperAgent
 ```
-
 </br>
 6. 시스템 설정에서 바뀐 배경화면을 확인하세요
-
-
-   
-
-
-
-
-
-
-
-
-
+<p align="center">
+  <img src="ss.png" width="800">
+</p>
