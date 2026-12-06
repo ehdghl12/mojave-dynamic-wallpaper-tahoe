@@ -20,25 +20,36 @@
 - 백그라운드 서비스 불필요
 - macOS의 기본 WallpaperAgent가 직접 처리
 
-아래 적용 방법을 따라 진행하세요.
 
+> 아래 적용 방법을 따라 진행하세요.
 
-1.`Mojave.heic`를 준비하세요.
- </br>2. `Mojave.heic`를 다음 위치에 복사합니다.
+> 1.`Mojave.heic`를 준비하세요. 
+
+> 2. `Mojave.heic`를 다음 위치에 복사합니다.
 ```text
 ~/Library/Application Support/com.apple.mobileAssetDesktop/
 ```
-3.`Mojave-Tahoe-Dynamic.command`를 실행하세요</br>
-4. 새로 변환된 Mojave-Tahoe-Dynamic.heic를 적용하세요
+<br/>
+
+
+> 3.`Mojave-Tahoe-Dynamic.command`를 실행하세요</br>
+
+
+> 4. 새로 변환된 Mojave-Tahoe-Dynamic.heic를 적용하세요
 ```bash
 osascript -e 'tell application "System Events" to tell every desktop to set picture to "'"$HOME/Pictures/Mojave-Tahoe-Dynamic.heic"'"'
 ```
-</br>5. 시스템 재부팅 혹은 아래 명령을 실행하세요
+<br/>
+
+
+> 5. 시스템 재부팅 혹은 아래 명령을 실행하세요
 ```bash
 killall WallpaperAgent
 ```
-</br>
-6. 시스템 설정에서 바뀐 배경화면을 확인하세요
+<br/>
+
+
+> 6. 시스템 설정에서 바뀐 배경화면을 확인하세요
 <p align="center">
   <img src="ss.png" width="800">
 </p>
